@@ -1,0 +1,78 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+body{
+    color: #244c3c;
+}
+:root {
+    --primaryborder: 2px solid black;
+}
+.onenav{
+display: flex;
+justify-content: center;
+align-items: center;
+}
+
+.onenavs{
+    display: flex;
+    justify-content: center;
+    margin-top: 60px;
+    font-weight: bolder;;
+}
+
+#mainborder {
+    border: var(--primaryborder);
+    background-color: #526c5b;
+}
+
+.navbar {
+    background-color: #425e6a;
+    height: 40px;
+    width: auto;
+    border: var(--primaryborder);
+}
+
+#maincontent {
+    background-color: #dcdcbb;
+    height: 600px;
+    width: 1400px;
+    border: var(--primaryborder);
+    margin: auto;
+    margin-top: 60px;
+    margin-bottom: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 250px;
+}
+
+.boxes {
+    height: 400px;
+    width: 400px;
+    border: var(--primaryborder);
+}
+#note{
+    height: auto;
+    width: auto;
+    border: var(--primaryborder);
+    margin: 30px;
+    padding: 30px;
+    border-radius: 30px;
+    background-color: #dcdcbb;
+}
+#fixed{
+    position: fixed;
+    margin-top: 50px;
+    right: 10px;
+    height: 80px;
+    width: 80px;
+    overflow: hidden;
+    border: 1px solid black;
+    border-radius: 50%;
+}
+ p{
+    display:flex;
+    justify-content: center;
+    align-content: center;   
+}
